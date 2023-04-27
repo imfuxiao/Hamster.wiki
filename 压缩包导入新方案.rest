@@ -2,7 +2,32 @@
 =============
 #. 将准备好的输入方案文件直接打包成 Zip 文件, 无需配合仓的目录结构;
 
-.. image:: https://user-images.githubusercontent.com/16473026/234827909-cbe4a242-c29e-45fd-ade7-9984651db48b.png
+   .. image:: https://user-images.githubusercontent.com/16473026/234827909-cbe4a242-c29e-45fd-ade7-9984651db48b.png
+
+   `default.custom.yaml` 文件中的内容如下
+
+   .. code-block::
+
+      # patch: Rime default settings
+      # encoding: utf-8
+
+      patch:
+        schema_list:
+          - schema: wubi091
+
+   这样 patch 后, 输入法案列表中只剩 wubi091.
+
+   如果还想保持原有的输入方案, 可以用下面的内容代替
+
+   .. code-block::
+
+      # patch: Rime default settings
+      # encoding: utf-8
+
+      patch:
+        schema_list/+:
+          - schema: wubi091
+
 
 #. 发送到微信文件助手;
 #. 手机上点<其他应用打开>, 找到仓输入法点击即可;
