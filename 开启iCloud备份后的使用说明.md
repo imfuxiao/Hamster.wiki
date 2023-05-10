@@ -1,10 +1,10 @@
 # iCloud备份功能
 ## 开启步骤：
-1、iCloud备份功能在高阶设置下的同步与备份里面
+1、iCloud备份功能在高阶设置下的同步与备份里面。
 
-2、勾选开启iCloud
+2、勾选开启iCloud。
 
-3、首次开启iCloud会将仓内的方案配置拷贝至iCloud下的Hamster/Rime目录下
+3、首次开启iCloud会将仓内的方案配置拷贝至iCloud下的Hamster/Rime目录下，并切换使用此目录。
 
 ## 开启iCloud备份的注意事项！
 
