@@ -119,7 +119,7 @@
   例如：
   * `action: { symbol: { char: 你好 } }`，会直接上屏“你好”。
 
-* `shortcutCommand: command`: 用来表示快捷指令，其中 `command` 表示指令名称。具体指令名称请参考 [#ShortCommand 选项](#ShortcutCommand选项)。
+* `shortcutCommand: command`: 用来表示快捷指令，其中 `command` 表示指令名称。具体指令名称请参考 [#ShortcutCommand 选项](#ShortcutCommand选项)。
 
   例如：
   * `action: { shortcutCommand: "#行首" }`：表示移动到行首。
