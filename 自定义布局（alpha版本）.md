@@ -17,30 +17,30 @@
   * 可选值，布尔类型，默认值为 `false`
   * 用于点击符号返回主键盘功能。
 * `rowHeight`：键盘中全部行的行高。如果为此项赋值，那么键盘的所有行高都为此值。
-  * 可选项，对应 [[#RowHeight选项]]，可分别为横屏或纵屏设置不同的高度。
+  * 可选项，对应 [RowHeight 选项](#RowHeight选项)，可分别为横屏或纵屏设置不同的高度。
 * `buttonInsets`: 按钮内距。
-  * 可选项，对应 [[#ButtonInsets选项]]。
+  * 可选项，对应 [ButtonInsets 选项](#ButtonInsets选项)。
 * `rows`: 键盘的行。
   * **必选项**，数组类型。
-  * 数组中每个元素对应 [[#Row模型]]
+  * 数组中每个元素对应 [Row 模型](#Row模型)
 
 ### Row模型
 
 * `rowHeight`: 当前行的行高。
-  * 可选项，对应 [[#RowHeight选项]]，可分别为横屏或纵屏设置不同的高度。
+  * 可选项，对应 [RowHeight 选项](#RowHeight选项)，可分别为横屏或纵屏设置不同的高度。
   * 如果自定义的键盘的所有行的高度是相等的，请使用 Keyboard 模型中的 `rowHeight` 属性。
 * `keys`：当前行的按键。
   * **必选项**，数组类型
-  * 数组中每个元素对应 [[#Key模型]]
+  * 数组中每个元素对应 [Key 模型](#Key模型)
 
 ### Key模型
 
 * `action`：按键对应的操作。
-  * **必选项**，字符串类型。内容必须符合 [#Action 选项](#Action-选项)，具体如何填写请参考 [#Action 选项](#Action-选项)。
+  * **必选项**，字符串类型。内容必须符合 [Action 选项](#Action选项)，具体如何填写请参考 [Action 选项](#Action选项)。
 
 * `width`：按键宽度。
   * 可选项，字符串类型。如果为空，则默认为 `input` 宽度选项。
-  * 填写值对应 [KeyWidth 选项](#KeyWidth-选项) 选项。
+  * 填写值对应 [KeyWidth 选项](#KeyWidth选项) 选项。
 
 * `processByRIME`：是否由 RIME 引擎处理。
 
@@ -61,14 +61,14 @@
     ```
 * `swipe`：按键滑动配置。
 
-  * 可选值，数组类型，每个元素对应 [#KeySwipe 模型](#KeySwipe-模型) 模型。如果为空，则表示该按键没有划动配置。
-  * 具体配置参考 [#KeySwipe 模型](#KeySwipe-模型)
+  * 可选值，数组类型，每个元素对应 [KeySwipe 模型](#KeySwipe模型) 模型。如果为空，则表示该按键没有划动配置。
+  * 具体配置参考 [KeySwipe 模型](#KeySwipe模型)
 
 
 ## KeySwipe模型
 
 * `direction`: 滑动方向。
-  * **必选值**，字符串类型。内容必须符合 [#Direction 选项](#Direction-选项) 选项。
+  * **必选值**，字符串类型。内容必须符合 [Direction 选项](#Direction选项) 选项。
 
 * `action`：表示划动触发的操作。
   * **必选值**，字符串类型。配置与 Key 模型中的 action 配置相同。
@@ -105,7 +105,7 @@
 
   > 注意：`characterMargin` 类型会经过 RIME 引擎处理，所以必须是 ASCII 中的单个字符，如果是多个，则截取首个字符。
   
-* `keyboardType: type`: 表示切换虚拟键盘的类型，其中 type 表示切换的类型。type 必须符合 [#KeyboardType 选项](#KeyboardType-选项)，具体如何填写请参考 [#KeyboardType 选项](#KeyboardType-选项)。
+* `keyboardType: type`: 表示切换虚拟键盘的类型，其中 type 表示切换的类型。type 必须符合 [KeyboardType 选项](#KeyboardType选项)，具体如何填写请参考 [KeyboardType 选项](#KeyboardType选项)。
 
   例如：
   * 表示切换到数字九宫格键盘 `action: { keyboardType: numericNineGrid }`
@@ -119,7 +119,7 @@
   例如：
   * `action: { symbol: { char: 你好 } }`，会直接上屏“你好”。
 
-* `shortcutCommand: command`: 用来表示快捷指令，其中 `command` 表示指令名称。具体指令名称请参考 [#ShortCommand 选项](#ShortCommand-选项)。
+* `shortcutCommand: command`: 用来表示快捷指令，其中 `command` 表示指令名称。具体指令名称请参考 [#ShortCommand 选项](#ShortCommand选项)。
 
   例如：
   * `action: { shortcutCommand: "#行首" }`：表示移动到行首。
