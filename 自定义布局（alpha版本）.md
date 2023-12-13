@@ -69,9 +69,8 @@
   * 可选值，数组类型，每个元素对应 [KeyCallout 模型](#KeyCallout模型) 模型。如果为空，则表示该按键长按呼出设置。
   * 具体配置参考 [KeyCallout 模型](#KeyCallout模型)
   * 例如：
-  `         callout: 
-              - action: { shortcutCommand: "#上个输入方案" }
-                label: English`
+  `         callout:
+  *           - action: { shortcutCommand: "#上个输入方案" }`
 
 ## KeySwipe模型
 
