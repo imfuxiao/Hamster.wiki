@@ -64,6 +64,10 @@
   * 可选值，数组类型，每个元素对应 [KeySwipe 模型](#KeySwipe模型) 模型。如果为空，则表示该按键没有划动配置。
   * 具体配置参考 [KeySwipe 模型](#KeySwipe模型)
 
+* `callout`：按键长按呼出视图配置。
+
+  * 可选值，数组类型，每个元素对应 [KeyCallout 模型](#KeyCallout模型) 模型。如果为空，则表示该按键长按呼出设置。
+  * 具体配置参考 [KeyCallout 模型](#KeyCallout模型)
 
 ## KeySwipe模型
 
@@ -71,7 +75,7 @@
   * **必选值**，字符串类型。内容必须符合 [Direction 选项](#Direction选项) 选项。
 
 * `action`：表示划动触发的操作。
-  * **必选值**，字符串类型。配置与 Key 模型中的 action 配置相同。
+  * **必选值**，配置与 Key 模型中的 action 配置相同。
   
 * `label`: 表示划动显示的文本。
   * 可选值，字符串类型。配置与 Key 模型中的 label 配置相同。
@@ -83,6 +87,17 @@
   * 可选值。布尔类型(true/false)。如果不填写，默认为 false，即不经过 rime 引擎处理。
   > 注意：此参数对 symbol 类型无效，symbol 类型始终不经过 rime 引擎处理
 
+## KeyCallout模型
+
+> 注意：由于呼出视图的大小限制，单个选项宽度为按钮宽度，所以显示的 label 会截取，只显示首个字符。
+
+* `action`：表示触发的操作。
+  * **必选值**，配置与 Key 模型中的 action 配置相同。
+  * 如果不想呼出的 action 操作由 RIME 处理，请使用 `symbol`, `character`开头的操作会经过 rime 引擎处理。
+
+* `label`: 表示划动显示的文本。
+  * 必选值，字符串类型。配置与 Key 模型中的 label 配置相同。
+  * 由于呼出视图的宽度限制（单个选项宽度等于按钮宽度），所以显示时，会截取 label 首个字符作为显示字符。
 
 ## Action选项
 
