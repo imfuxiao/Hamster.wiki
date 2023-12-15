@@ -156,14 +156,6 @@ keyboard:
 
   # 按键下方边框
   enableButtonUnderBorder: true
-  
-  # 字体文件名称
-  # 注意：自定义字体请放在 `应用目录/Rime/Font` 文件夹下，如没有此目录，请自行创建
-  fontFileName:
-  
-  # 字体名称
-  # 注意：字体名称与字体文件名可能是不同的
-  fontName:
 
   # 配色方案
   # 来源: https://github.com/rime/squirrel/blob/master/data/squirrel.yaml
